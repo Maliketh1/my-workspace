@@ -1,0 +1,85 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: inherit;
+    font: inherit;
+    margin: 0;
+}
+
+body {
+    font-family: "Poppins";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.dropdown-btn {
+    width: 160px;
+    height: 50px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    gap: 6px;
+    background-color: #1976D2;
+    color: #fff;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.dropdown-btn svg {
+    width: 22px;
+    transition: all 300ms ease-in 80ms;
+}
+
+.dropdown-content {
+    width: 160px;
+    align-items: center;
+    gap: 6px;
+    background-color: #fbfbfb;
+    box-shadow:  1px 1px 4px rgba(0, 0, 0,0.4);
+    padding: 10px;
+    border-radius: 6px;
+    visibility: hidden;
+    position: absolute;
+    top: 50px;
+    transition: all 200ms ease-in 80ms;
+    opacity: 0;
+}
+
+.dropdown-content a {
+    text-decoration: none;
+    color: #1b1b1b;
+    display: block;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.dropdown-content a:last-child {
+    margin-bottom: 0px;
+}
+
+.dropdown:hover .dropdown-content{
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(12px);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown:hover .dropdown-btn svg {
+    transform: rotate(180deg);
+}
+
+.dropdown:hover .dropdown-btn{
+    background-color: #303F9F;
+}

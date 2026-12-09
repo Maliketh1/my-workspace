@@ -1,0 +1,111 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+    margin: 0;
+}
+
+body {
+    font-family: "Poppins";
+    font-weight: 300;
+    background-color: #080710;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.wrapper {  
+    width: 400px;
+    height: auto;
+    position: relative;
+}
+
+.shape{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    position: absolute;
+    z-index: -1;
+}
+
+.shape-one{
+    background: linear-gradient( 45deg, #BF360C, #FFC107);
+    top: -80px;
+    left: -80px;
+}
+
+.shape-two{
+    background: linear-gradient( 45deg, #0D47A1, #42A5F5);
+    bottom: -90px;
+    right: -60px;
+}
+
+.form {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 2555, 255, 0.13);
+    color: #fff;
+    padding: 50px 35px 35px 35px;
+    border: 2px solid rgba(255, 255, 255, 0.13);
+    border-radius: 10px;
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.form-title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-input-wrapper {
+    margin-bottom: 26px;
+}
+
+.form-input {
+    font-size: 14px;
+    display: block;
+    height: 50px;
+    background-color: rgba(255, 255, 255, 0.07);
+    font-weight: 300;
+    padding: 10px;
+    width: 100%;
+    margin-top: 8px;
+    border-radius: 3px;
+    color: #fff;
+}
+
+.form-label {
+    font-size: 16px;
+}
+
+input, button {
+    font-family: inherit;
+    border: none;
+    outline: none;
+}
+
+.form-submit {
+    width: 100%;
+    height: 55px;
+    background-color: #fff;
+    color: #080710;
+    border-radius: 4px;
+    text-align: center;
+    padding: 15px 0px;
+    display: block;
+    font-size: 18px;
+    align-items: center;
+    margin-top: 60px;
+    font-weight: bold;
+}
+
+.form-input::placeholder {
+    color: #e5e5e5;
+}
+

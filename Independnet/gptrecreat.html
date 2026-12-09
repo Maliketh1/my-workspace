@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="gptcssrecreat.css">
+</head>
+<body>
+    <header class="header-title">
+        <h1>تست سنجش سرعت تایپ</h1>
+    </header>
+    <main class="main-part">
+        <div class="description">
+            <p dir="rtl">
+                 فرایند سنجش سرعت تایپ بدین گونه است 
+                 که با شروع تایپ کاربر , تایمر شروع به شمارش زمان میکند 
+               !!! و با تایپ هر حرف توسط کاربر مطابقت متن کاربر با متن نمایش داده شده چک میشود
+            </p>
+        </div>
+        <section class="test-area">
+            <div class="sample-title">
+                متن الگو :
+            </div>
+            <div class="sample">
+                <p>The text to test.</p>
+            </div>
+            <div text-area-wrapper="">
+                <textarea name="textarea" id="test-arena" rows="6" placeholder="با تایپ اولین حرف تایمر شمارش را آعاز میکند"></textarea>
+            </div>
+            <div class="pa-part">
+                <section id="clock">
+                    <div class="timer">00:00:00</div>
+                </section>
+                <button id="reset">از نو</button>
+            </div>
+        </section>
+    </main>
+    <script src="JS.js"></script>
+</body>
+</html>

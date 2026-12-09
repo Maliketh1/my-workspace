@@ -1,0 +1,68 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    font: inherit;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    width: 1000px;
+    height: 600px;
+    margin-top: 60px;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: #000000;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.shape-holder {
+    padding: 30px;
+    width: inherit;
+    height: inherit;
+    justify-content: space-evenly;
+    flex-direction: column;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    /* transition: all 200ms ease-in; */
+}
+
+div {
+    transition: all 200ms ease;
+}
+
+.sticks {
+    width: 90%;
+    height: 30px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+.isOpen{
+    transform: rotate(45deg) translateY(26px) translateX(26px);
+    width: 130%;
+}
+.isVanish{
+    display: none;
+}
+.isOpenOpposite{
+    transform: rotate(-45deg) translateY(-26px) translateX(26px);
+    width: 130%;
+}

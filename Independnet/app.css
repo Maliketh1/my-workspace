@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    outline: none;
+    margin: 0;
+}
+div {
+        position: absolute;
+        top: 200px;
+        left: 450px;
+    }
+    ::placeholder {
+        font-size: 16px;
+    }
+    .gandi {
+        font-size: 17px;
+        text-align: right;
+        -webkit-text-fill-color: white;
+    }
+    form {
+        text-align: center;
+    }
+    input {
+            border-radius: 25px;
+            border-style: hidden;
+            padding: 25px 23px 23px 53px;
+        }
+    body {
+        background-color: #232323;
+    }
+    input {
+        width: 650px; height: 50px;
+    }
+.hWdRGb {
+    position: absolute;
+    width: 30px;
+    left: 1055px;
+    top: 324px;
+    fill: #5c5c5c;
+}
+.ByCvB {
+    position: absolute;
+    left: 1015px;
+    top: 324px;
+    width: 30px;
+    fill: #5c5c5c;
+}
+.searchicon {
+    position: absolute;
+    width: 30px;
+    top: 325px;
+    fill: #5c5c5c;
+    left: 465px;
+}
+#gmailid {
+    margin-top: 20px;
+    margin-left: 900px;
+}
+#custombutton {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    
+}
+#lucky {
+    position: absolute;
+    left: 51%;
+    top: 54%;
+    border-style: hidden;
+    height: 40px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.984);
+    background-color: rgb(58, 58, 58);
+    width: 150px;
+}
+#gsearch {
+    position: absolute;
+    left: 40%;
+    top: 54%;
+    border-style: hidden;
+    height: 40px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.984);
+    background-color: rgb(58, 58, 58);
+    width: 150px;
+}
+#footer {
+    background-color: rgb(34, 34, 34);
+    display: block;
+    padding: 10px;
+}
+.options {
+    padding: 10px;
+}
+

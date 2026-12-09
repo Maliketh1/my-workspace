@@ -1,0 +1,18 @@
+color.reverse();
+color.shift();
+color.unshift("orange");
+color.pop();
+color.push("orange");
+color.slice();
+color.indexOf("word",0);
+color.join(" | ");
+
+
+function CreatLiElement() 
+{
+    var node=document.createElement("li");
+    var textNode=document.createTextNode("Kiarash");
+    node.appendChild(textNode);
+    document.getElementById("myList").appendChild(node);
+}
+CreatLiElement();
