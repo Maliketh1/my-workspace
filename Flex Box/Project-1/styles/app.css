@@ -612,6 +612,9 @@ body {
     .works-content__text {
         margin: 0 auto;
     }
+    .header-content__link:nth-child(1) {
+        background-color: #f40a0a;
+    }
 }
 
 .fa-times {
