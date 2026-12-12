@@ -641,27 +641,6 @@ body {
     justify-content: center;
     gap: 1rem;
   }
-  .portfolio .container {
-    justify-content: center;
-  }
-  .portfolio-items {
-    justify-content: space-between;
-    display: flex;
-    flex-wrap: wrap;
-  }
-  .portfolio__item {
-    margin: 0;
-    max-width: 150px;
-  }
-  .holder-boy {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
-  }
-  .main {
-    padding-bottom: 0;
-  }
   .newsletter {
     padding: 0.5rem;
   }
