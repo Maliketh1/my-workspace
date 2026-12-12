@@ -552,6 +552,9 @@ body {
   .container {
     max-width: 960px;
   }
+  .portfolio__item {
+    flex-basis: 28rem;
+  }
 }
 
 @media only screen and (max-width: 992px) {
@@ -560,6 +563,12 @@ body {
   }
   .header__link {
     display: none;
+  }
+  .portfolio__item {
+    flex-basis: 20rem;
+  }
+  .companies {
+    justify-content: center;
   }
 }
 
